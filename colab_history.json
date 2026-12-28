@@ -1,0 +1,62 @@
+[
+  {
+    "accuracy": 0.7757,
+    "loss": 0.675,
+    "val_accuracy": 0.8727,
+    "val_loss": 0.3874
+  },
+  {
+    "accuracy": 0.8629,
+    "loss": 0.392,
+    "val_accuracy": 0.8883,
+    "val_loss": 0.3496
+  },
+  {
+    "accuracy": 0.8846,
+    "loss": 0.342,
+    "val_accuracy": 0.8821,
+    "val_loss": 0.3437
+  },
+  {
+    "accuracy": 0.8929,
+    "loss": 0.3115,
+    "val_accuracy": 0.8977,
+    "val_loss": 0.295
+  },
+  {
+    "accuracy": 0.8995,
+    "loss": 0.286,
+    "val_accuracy": 0.9067,
+    "val_loss": 0.2805
+  },
+  {
+    "accuracy": 0.9023,
+    "loss": 0.2823,
+    "val_accuracy": 0.9071,
+    "val_loss": 0.2959
+  },
+  {
+    "accuracy": 0.9109,
+    "loss": 0.2604,
+    "val_accuracy": 0.9055,
+    "val_loss": 0.2803
+  },
+  {
+    "accuracy": 0.913,
+    "loss": 0.2522,
+    "val_accuracy": 0.9118,
+    "val_loss": 0.2581
+  },
+  {
+    "accuracy": 0.913,
+    "loss": 0.2458,
+    "val_accuracy": 0.9043,
+    "val_loss": 0.2899
+  },
+  {
+    "accuracy": 0.9184,
+    "loss": 0.2311,
+    "val_accuracy": 0.9149,
+    "val_loss": 0.2521
+  }
+]
