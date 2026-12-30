@@ -1,0 +1,16 @@
+{
+  "test_images": 2572,
+  "output_width": 18,
+  "no_positive_warnings": 10,
+  "display_decimals": 2,
+  "classes": {
+    "basophil":     {"column": 1,  "support": 184, "pr_auc": 0.96},
+    "eosinophil":   {"column": 5,  "support": 469, "pr_auc": 1.00},
+    "erythroblast": {"column": 6,  "support": 234, "pr_auc": 0.97},
+    "ig":           {"column": 7,  "support": 435, "pr_auc": 0.93},
+    "lymphocyte":   {"column": 9,  "support": 183, "pr_auc": 0.98},
+    "monocyte":     {"column": 10, "support": 214, "pr_auc": 0.90},
+    "neutrophil":   {"column": 11, "support": 500, "pr_auc": 0.98},
+    "platelet":     {"column": 12, "support": 353, "pr_auc": 1.00}
+  }
+}
